@@ -519,7 +519,7 @@ section p { max-width: 680px; }
 
 .contact-details {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
   max-width: 920px;
   margin: 48px auto 0;
@@ -554,6 +554,29 @@ section p { max-width: 680px; }
   color: var(--amber);
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+.contact-icon {
+  display: grid;
+  width: 46px;
+  height: 46px;
+  margin-bottom: 14px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--amber);
+  color: var(--teal-950);
+}
+
+.contact-icon svg { width: 22px; height: 22px; }
+
+.contact-icon.is-whatsapp { background: #25d366; }
+
+.contact-icon.is-gmail { background: #c5221f; color: var(--white); }
+
+.contact-detail .gmail-link {
+  margin-top: 14px;
+  color: var(--amber);
+  font-weight: 700;
 }
 
 /* Contact form */
@@ -722,6 +745,8 @@ section p { max-width: 680px; }
   .contact-details { grid-template-columns: 1fr; }
 
   .contact-detail { text-align: center; }
+
+  .contact-icon { margin-inline: auto; }
 }
 
 @media (max-width: 480px) {
