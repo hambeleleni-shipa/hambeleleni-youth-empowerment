@@ -1,6 +1,6 @@
 // Add your WhatsApp number: country code first, digits only.
 // Namibian example format: 26481XXXXXXX
-const WHATSAPP_NUMBER = "";
+const WHATSAPP_NUMBER = "264817261009";
 
 document.documentElement.classList.add("js");
 
